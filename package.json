@@ -1,0 +1,27 @@
+{
+  "name": "ai-harness-viz",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Interactive tutorial visualizing how an AI agent harness (Claude Code) works.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "homepage": "https://hjoshifonteva.github.io/AI-Harness-Viz",
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "gh-pages": "^6.1.0",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.3"
+  }
+}
