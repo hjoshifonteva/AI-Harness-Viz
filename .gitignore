@@ -30,3 +30,6 @@ pnpm-debug.log*
 
 # Vite preview cache
 .vite/
+
+# TS incremental build cache
+*.tsbuildinfo
